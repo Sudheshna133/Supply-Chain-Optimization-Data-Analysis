@@ -27,3 +27,5 @@ To analyze supply chain data using SQL in order to identify demand fluctuations,
 <img width="1088" height="544" alt="Supply Chain Optimization Dashboard" src="https://github.com/user-attachments/assets/84a8acbc-3ea7-4acc-a95d-70494f30ec93" />
 
 
+
+
